@@ -3,14 +3,18 @@ const WHATSAPP = "5511999999999"; // substitua pelo WhatsApp da loja
 
 // Edite esta lista com seus produtos reais. Coloque as fotos dentro da pasta imagens/.
 const produtos = [
- {id:1,nome:"Nome do produto 1",categoria:"Conjuntos",preco:0,imagem:"imagens/produto1.jpg",destaque:true},
- {id:2,nome:"Nome do produto 2",categoria:"Sutiãs",preco:0,imagem:"imagens/produto2.jpg",destaque:true},
- {id:3,nome:"Nome do produto 3",categoria:"Calcinhas",preco:0,imagem:"imagens/produto3.jpg",destaque:true},
- {id:4,nome:"Nome do produto 4",categoria:"Pijamas",preco:0,imagem:"",destaque:false},
- {id:5,nome:"Nome do produto 5",categoria:"Camisolas",preco:0,imagem:"",destaque:false},
- {id:6,nome:"Nome do produto 6",categoria:"Conjuntos",preco:0,imagem:"",destaque:false},
- {id:7,nome:"Nome do produto 7",categoria:"Sutiãs",preco:0,imagem:"",destaque:false},
- {id:8,nome:"Nome do produto 8",categoria:"Calcinhas",preco:0,imagem:"",destaque:false}
+ {id:1,nome:"Conjunto Lilas G ",categoria:"Conjuntos",preco:89.90,imagem:"imagens/produto4.jpeg",destaque:true},
+ {id:2,nome:"Sutiã Preto G",categoria:"Sutiãs",preco:39.90,imagem:"imagens/produto1.jpeg",destaque:true},
+ {id:3,nome:"Pijama Preto M ",categoria:"pijama",preco:89.90,imagem:"imagens/Pijama1.jpeg",destaque:true},
+ {id:4,nome:"Pijama Vermelho G ",categoria:"Pijamas",preco:89.90,imagem:"imagens/pijama4.jpeg",destaque:false},
+ {id:5,nome:"Conjunto Vermelho M ",categoria:"Conjuntos",preco:70.00,imagem:"imagens/conjuto4.jpeg",destaque:false},
+ {id:6,nome:"Sutiã Tomara que Caia Preto G",categoria:"Sutiãs",preco:39.90,imagem:"imagens/Produto 3.jpeg",destaque:false},
+ {id:7,nome:"Sutiã Marrom GG",categoria:"Sutiãs",preco:59.90,imagem:"imagens/Produto 2.jpeg",destaque:false},
+ {id:8,nome:"Conjunto Rosa M",categoria:"Conjuntos",preco:99.90,imagem:"imagens/conjunto2.jpeg",destaque:false},
+ {id:9,nome:"Conjunto Vermelho M ",categoria:"Conjuntos",preco:115.00,imagem:"imagens/conjunto1.jpeg",destaque:false},
+ {id:10,nome:"Pijama Rosa G",categoria:"Pijamas",preco:89.90,imagem:"imagens/Pijama2.jpeg",destaque:false},
+ {id:11,nome:"Pijama Pink M",categoria:"Pijamas",preco:89.90,imagem:"imagens/pijama3.jpeg",destaque:false},
+ {id:12,nome:"Conjunto Pink G",categoria:"Conjuntos",preco:114.90,imagem:"imagens/conjunto3.jpeg",destaque:false}
 ];
 let carrinho=[]; let filtro="Todos";
 const moeda=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
