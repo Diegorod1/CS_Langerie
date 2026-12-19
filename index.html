@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f4cbd7"><title>CS Lingeries | Loja online</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="announcement">💕 Bem-vinda à CS Lingeries — escolha suas peças favoritas!</div>
+<header class="header">
+ <a class="logo" href="#inicio"><img src="imagens/logo.jpg" alt="CS Lingeries"></a>
+ <nav><a href="#inicio">Início</a><a href="#categorias">Categorias</a><a href="#destaques">Destaques</a><a href="#catalogo">Todos os produtos</a><a href="#contato">Contato</a></nav>
+ <div class="head-actions"><input id="busca" type="search" placeholder="Buscar produto..."><button class="cart-button" onclick="abrirCarrinho()">🛍 Sacola <b id="contador">0</b></button></div>
+</header>
+<main id="inicio">
+<section class="hero">
+ <div class="hero-copy"><span class="eyebrow">CS LINGERIES</span><h1>Seu momento.<br><em>Sua beleza.</em></h1><p>Peças escolhidas com carinho para acompanhar você em todos os momentos.</p><a class="btn" href="#catalogo">COMPRAR AGORA</a></div>
+ <div class="hero-image"><div class="hero-circle">♡</div><div class="hero-note">Beleza e conforto<br>em cada detalhe</div></div>
+</section>
+<section class="benefits"><div>♡ <b>Atendimento especial</b><small>Estamos aqui para ajudar</small></div><div>✧ <b>Peças selecionadas</b><small>Para você se sentir incrível</small></div><div>♡ <b>Pedido fácil</b><small>Finalize pelo WhatsApp</small></div></section>
+<section class="section" id="categorias"><div class="section-title"><span>ENCONTRE O QUE PROCURA</span><h2>Compre por categoria</h2><p>Um cantinho para cada preferência.</p></div><div class="category-grid">
+ <a class="category" href="#catalogo" data-filter="Conjuntos"><div class="category-art">♡</div><b>Conjuntos</b><small>Ver coleção →</small></a>
+ <a class="category" href="#catalogo" data-filter="Sutiãs"><div class="category-art">✿</div><b>Sutiãs</b><small>Ver coleção →</small></a>
+ <a class="category" href="#catalogo" data-filter="Calcinhas"><div class="category-art">♡</div><b>Calcinhas</b><small>Ver coleção →</small></a>
+ <a class="category" href="#catalogo" data-filter="Pijamas"><div class="category-art">☾</div><b>Pijamas</b><small>Ver coleção →</small></a>
+</div></section>
+<section class="promo"><div><span>UM TOQUE DE CARINHO</span><h2>Encontre sua<br>próxima peça favorita.</h2><p>Explore as novidades da CS Lingeries.</p><a class="btn light" href="#catalogo">VER PRODUTOS</a></div><div class="promo-deco">CS<br><i>Lingeries</i></div></section>
+<section class="section" id="destaques"><div class="section-title"><span>ESCOLHIDOS COM CARINHO</span><h2>Em destaque 💗</h2><p>Confira alguns produtos da nossa loja.</p></div><div class="products" id="destaquesLista"></div></section>
+<section class="section catalog" id="catalogo"><div class="section-title"><span>CATÁLOGO CS LINGERIES</span><h2>Nossos produtos</h2><p>Escolha seus favoritos e monte seu pedido.</p></div>
+ <div class="filters"><button class="filter active" data-filter="Todos">Todos</button><button class="filter" data-filter="Conjuntos">Conjuntos</button><button class="filter" data-filter="Sutiãs">Sutiãs</button><button class="filter" data-filter="Calcinhas">Calcinhas</button><button class="filter" data-filter="Pijamas">Pijamas</button><button class="filter" data-filter="Camisolas">Camisolas</button></div>
+ <div class="products" id="listaProdutos"></div>
+</section>
+<section class="contact" id="contato"><span>FICOU COM DÚVIDA?</span><h2>Vamos conversar 💕</h2><p>Chame a CS Lingeries pelo WhatsApp. Será um prazer atender você!</p><a class="btn" id="contatoWhatsapp" href="#">FALAR NO WHATSAPP</a></section>
+</main>
+<footer><img src="imagens/logo.jpg" alt="CS Lingeries"><p>Beleza • Conforto • Autoestima</p><small>© <span id="ano"></span> CS Lingeries. Todos os direitos reservados.</small></footer>
+<div class="shade" id="shade" onclick="fecharCarrinho()"></div><aside class="drawer" id="drawer"><div class="drawer-head"><h2>Sua sacola 🛍</h2><button onclick="fecharCarrinho()" class="x">×</button></div><div id="itens"></div><div class="drawer-total"><span>Total</span><b id="total">R$ 0,00</b></div><label class="field">Seu nome<input id="nomeCliente" placeholder="Como podemos te chamar?"></label><label class="field">Observações (opcional)<textarea id="observacoes" placeholder="Ex.: preferência de cor, dúvida de tamanho..."></textarea></label><button class="btn checkout" onclick="finalizarPedido()">FINALIZAR PEDIDO PELO WHATSAPP</button><small class="hint">Seu pedido será enviado em uma mensagem pronta para o WhatsApp. A compra só será confirmada após atendimento.</small></aside>
+<script src="script.js"></script>
+</body></html>
