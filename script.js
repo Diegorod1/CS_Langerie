@@ -1,5 +1,5 @@
 // CONFIGURE AQUI: número com DDI 55 + DDD + telefone, somente números.
-const WHATSAPP = "5511999999999"; // substitua pelo WhatsApp da loja
+const WHATSAPP = "5511971539891"; // substitua pelo WhatsApp da loja
 
 // Edite esta lista com seus produtos reais. Coloque as fotos dentro da pasta imagens/.
 const produtos = [
